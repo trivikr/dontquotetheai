@@ -101,6 +101,12 @@
       "hreflang": "ne",
       "label": "NE — नेपाली",
       "file": "ne.html"
+    },
+    {
+      "code": "hi",
+      "hreflang": "hi",
+      "label": "HI — हिन्दी",
+      "file": "hi.html"
     }
   ]
 }
